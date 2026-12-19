@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" font-family="Golos Text, Segoe UI, Arial, sans-serif">
+  <title>Порівняння: вразлива камера з паролем admin і захищений пристрій із замком</title>
+  <rect width="800" height="580" fill="#d8d8d4"/>
+  <rect x="400" width="400" height="580" fill="#cbcbc6"/>
+  <path d="M400 0 V580" stroke="#111" stroke-width="3"/>
+  <text x="40" y="56" font-size="30" font-weight="700" fill="#111">Вразливо</text>
+  <text x="440" y="56" font-size="30" font-weight="700" fill="#111">Захищено</text>
+
+  <!-- камера на кронштейні -->
+  <g stroke="#111" stroke-width="3" stroke-linejoin="round">
+    <rect x="40" y="96" width="16" height="70" fill="#111"/>
+    <path d="M56 130 H96 L110 150" fill="none" stroke-width="5"/>
+    <path d="M96 120 L260 96 L280 150 L112 176 Z" fill="#fff"/>
+    <circle cx="268" cy="124" r="22" fill="#111"/><circle cx="268" cy="124" r="8" fill="#ffe600" stroke="none"/>
+  </g>
+  <rect x="150" y="166" width="136" height="26" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="158" y="184" font-size="14" fill="#111">прошивка 2019 р.</text>
+
+  <!-- вікно входу -->
+  <rect x="40" y="226" width="320" height="250" fill="#fff" stroke="#111" stroke-width="3"/>
+  <rect x="40" y="226" width="320" height="40" fill="#111"/>
+  <text x="58" y="252" font-size="17" font-weight="700" fill="#fff">Вхід у камеру</text>
+  <text x="62" y="296" font-size="14" fill="#555">Логін</text>
+  <rect x="60" y="304" width="280" height="38" fill="#ececea" stroke="#111" stroke-width="2"/>
+  <text x="72" y="330" font-size="18" fill="#111">admin</text>
+  <text x="62" y="366" font-size="14" fill="#555">Пароль</text>
+  <rect x="60" y="374" width="280" height="38" fill="#ececea" stroke="#111" stroke-width="2"/>
+  <text x="72" y="400" font-size="18" fill="#111">admin</text>
+  <rect x="60" y="426" width="110" height="34" fill="#111"/>
+  <text x="115" y="448" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Увійти</text>
+  <rect x="150" y="490" width="210" height="36" fill="#ffe600" stroke="#111" stroke-width="2.5"/>
+  <text x="255" y="514" text-anchor="middle" font-size="15" font-weight="700" fill="#111">пароль за замовчуванням</text>
+  <path d="M300 412 L280 490" stroke="#111" stroke-width="2"/>
+
+  <!-- замок -->
+  <path d="M530 250 V190 A70 70 0 0 1 670 190 V250" fill="none" stroke="#111" stroke-width="26" stroke-linecap="round"/>
+  <path d="M530 250 V190 A70 70 0 0 1 670 190 V250" fill="none" stroke="#6b6b67" stroke-width="12" stroke-linecap="round"/>
+  <rect x="480" y="240" width="240" height="180" rx="14" fill="#ffe600" stroke="#111" stroke-width="4"/>
+  <circle cx="600" cy="310" r="20" fill="#111"/><path d="M590 318 L584 370 H616 L610 318 Z" fill="#111"/>
+  <g font-size="17" fill="#111">
+    <g stroke="#111" stroke-width="3" fill="none">
+      <path d="M484 460 l7 8 l13 -16"/><path d="M484 496 l7 8 l13 -16"/><path d="M484 532 l7 8 l13 -16"/>
+    </g>
+    <text x="516" y="468">унікальний пароль + 2FA</text>
+    <text x="516" y="504">оновлена прошивка</text>
+    <text x="516" y="540">шифрування трафіку</text>
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" font-family="Golos Text, Segoe UI, Arial, sans-serif">
+  <title>Вулиця розумного міста: ліхтар із датчиком, табло на зупинці, автобус із GPS, світлофор, смітник із датчиком, станція якості повітря і вежа зв'язку</title>
+  <rect width="800" height="580" fill="#d8d8d4"/>
+  <!-- будинки -->
+  <g fill="#c4c4bf" stroke="#111" stroke-width="2.5">
+    <rect x="10" y="190" width="150" height="230"/>
+    <rect x="170" y="120" width="130" height="300"/>
+    <rect x="310" y="210" width="110" height="210"/>
+    <rect x="430" y="150" width="150" height="270"/>
+    <rect x="590" y="230" width="90" height="190"/>
+    <rect x="690" y="170" width="110" height="250"/>
+  </g>
+  <g fill="#e6e6e2">
+    <path d="M28 210h20v20h-20zM62 210h20v20h-20zM96 210h20v20h-20zM130 210h20v20h-20zM28 246h20v20h-20zM62 246h20v20h-20zM96 246h20v20h-20zM130 246h20v20h-20z"/>
+    <path d="M186 140h22v24h-22zM222 140h22v24h-22zM258 140h22v24h-22zM186 180h22v24h-22zM222 180h22v24h-22zM258 180h22v24h-22zM186 220h22v24h-22zM222 220h22v24h-22zM258 220h22v24h-22z"/>
+    <path d="M326 230h20v20h-20zM360 230h20v20h-20zM394 230h16v20h-16zM326 266h20v20h-20zM360 266h20v20h-20z"/>
+    <path d="M448 170h24v26h-24zM488 170h24v26h-24zM528 170h24v26h-24zM448 212h24v26h-24zM528 212h24v26h-24zM448 254h24v26h-24zM488 254h24v26h-24z"/>
+    <path d="M604 250h22v22h-22zM642 250h22v22h-22zM604 288h22v22h-22z"/>
+    <path d="M706 190h22v24h-22zM744 190h22v24h-22zM706 230h22v24h-22zM744 230h22v24h-22zM706 270h22v24h-22z"/>
+  </g>
+  <rect x="488" y="212" width="24" height="26" fill="#ffe600"/>
+  <rect x="222" y="180" width="22" height="24" fill="#ffe600"/>
+  <!-- вежа зв'язку -->
+  <g stroke="#111" stroke-width="2.5" fill="none">
+    <path d="M745 170 L752 90 L759 170 M747 140 H757 M749 115 H755"/>
+    <path d="M736 86 A20 20 0 0 1 768 86 M728 76 A32 32 0 0 1 776 76" />
+  </g>
+  <circle cx="752" cy="88" r="5" fill="#ffe600" stroke="#111" stroke-width="2"/>
+  <!-- тротуар і дорога -->
+  <rect y="420" width="800" height="22" fill="#e9e9e5" stroke="#111" stroke-width="2"/>
+  <rect y="442" width="800" height="138" fill="#8f8f8a"/>
+  <path d="M0 512 H800" stroke="#fff" stroke-width="4" stroke-dasharray="30 22"/>
+  <!-- паркування з датчиками -->
+  <path d="M600 442 V500 M680 442 V500 M760 442 V500" stroke="#fff" stroke-width="3"/>
+  <g stroke="#111" stroke-width="2.5">
+    <path d="M610 492 V470 L622 460 H658 L670 470 V492 Z" fill="#fff"/>
+    <circle cx="624" cy="494" r="6" fill="#111"/><circle cx="656" cy="494" r="6" fill="#111"/>
+  </g>
+  <circle cx="720" cy="478" r="9" fill="#ffe600" stroke="#111" stroke-width="2.5"/>
+  <!-- ліхтар -->
+  <g stroke="#111" stroke-width="3" fill="none">
+    <path d="M80 420 V140 H128"/>
+  </g>
+  <rect x="112" y="136" width="34" height="12" rx="3" fill="#111"/>
+  <path d="M129 148 L104 420 H154 Z" fill="#ffe600" opacity=".55"/>
+  <circle cx="86" cy="182" r="5" fill="#ffe600" stroke="#111" stroke-width="2"/>
+  <!-- зупинка з табло -->
+  <g stroke="#111" stroke-width="2.5">
+    <rect x="186" y="300" width="128" height="10" fill="#111"/>
+    <path d="M196 310 V420 M304 310 V420" fill="none"/>
+    <rect x="204" y="320" width="92" height="36" fill="#111"/>
+  </g>
+  <text x="250" y="344" text-anchor="middle" font-size="15" font-weight="700" fill="#ffe600">№24 · 3 хв</text>
+  <!-- смітник -->
+  <g stroke="#111" stroke-width="2.5">
+    <path d="M336 378 H368 L364 420 H340 Z" fill="#fff"/>
+    <rect x="332" y="370" width="40" height="8" fill="#111"/>
+    <rect x="346" y="392" width="12" height="24" fill="#fff" stroke-width="1.5"/>
+    <rect x="346" y="404" width="12" height="12" fill="#ffe600" stroke="none"/>
+  </g>
+  <!-- станція якості повітря -->
+  <g stroke="#111" stroke-width="2.5">
+    <rect x="452" y="300" width="50" height="40" fill="#fff"/>
+    <path d="M458 312 H496 M458 322 H496 M458 332 H486" stroke-width="1.5"/>
+  </g>
+  <!-- автобус -->
+  <g stroke="#111" stroke-width="3" stroke-linejoin="round">
+    <rect x="300" y="448" width="250" height="78" rx="12" fill="#fff"/>
+    <path d="M316 462 H380 V492 H316 Z M392 462 H456 V492 H392 Z M468 462 H532 V492 H468 Z" fill="#c4c4bf"/>
+    <circle cx="350" cy="528" r="14" fill="#111"/><circle cx="500" cy="528" r="14" fill="#111"/>
+  </g>
+  <rect x="306" y="502" width="238" height="8" fill="#ffe600"/>
+  <g fill="none" stroke="#111" stroke-width="2.5"><path d="M412 434 A18 18 0 0 1 438 434 M404 424 A30 30 0 0 1 446 424"/></g>
+  <circle cx="425" cy="440" r="5" fill="#ffe600" stroke="#111" stroke-width="2"/>
+  <!-- світлофор -->
+  <g stroke="#111" stroke-width="2.5">
+    <path d="M572 420 V300" fill="none"/>
+    <rect x="558" y="260" width="28" height="70" rx="6" fill="#111"/>
+    <circle cx="572" cy="276" r="7" fill="#555"/><circle cx="572" cy="295" r="7" fill="#555"/><circle cx="572" cy="314" r="7" fill="#ffe600"/>
+  </g>
+
+  <!-- підписи -->
+  <g font-size="14" font-weight="600" fill="#111">
+    <g fill="#fff"><rect x="12" y="98" width="164" height="26" /><rect x="186" y="270" width="120" height="24" /><rect x="320" y="342" width="108" height="24"/><rect x="438" y="268" width="128" height="26"/><rect x="590" y="200" width="120" height="44"/><rect x="636" y="38" width="96" height="44"/><rect x="352" y="548" width="160" height="26"/><rect x="660" y="520" width="134" height="44"/></g>
+    <text x="20" y="116">ліхтар з датчиком</text>
+    <text x="194" y="287">табло зупинки</text>
+    <text x="328" y="359">заповненість</text>
+    <text x="446" y="286">якість повітря</text>
+    <text x="598" y="218">адаптивний</text><text x="598" y="236">світлофор</text>
+    <text x="644" y="56">зв'язок</text><text x="644" y="74">5G / LoRa</text>
+    <text x="360" y="566">GPS-трекер автобуса</text>
+    <text x="668" y="538">датчик місця:</text><text x="668" y="556">вільно</text>
+  </g>
+  <path d="M720 487 V520" stroke="#111" stroke-width="1.5"/>
+</svg>

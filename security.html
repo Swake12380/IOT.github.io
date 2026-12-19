@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Безпека даних — Інтернет речей</title>
+  <meta name="claude:search" content="Сторінка про безпеку даних в Інтернеті речей: чому розумні пристрої вразливі, які дані вони збирають, реальні випадки злому (ботнет Mirai, Jeep, акваріум у казино, камери Ring), інтерактивний чекліст захисту, закони та тест для самоперевірки.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M6 7l5 5M24 8l-5 4M7 24l4-5M24 23l-5-4" stroke="currentColor" stroke-width="2"/><circle cx="4" cy="5" r="3" fill="currentColor"/><circle cx="26" cy="6" r="3" fill="currentColor"/><circle cx="5" cy="26" r="3" fill="currentColor"/><circle cx="26" cy="25" r="3" fill="currentColor"/><circle cx="15" cy="15" r="6" fill="#ffe600" stroke="currentColor" stroke-width="2.5"/></svg>
+      Інтернет речей
+    </a>
+    <nav class="menu" aria-label="Головне меню">
+      <a href="index.html">Головна</a>
+      <a href="smart-home.html">Розумний дім</a>
+      <a href="smart-city.html">Розумне місто</a>
+      <a href="security.html" aria-current="page">Безпека даних</a>
+      <a href="about.html">Про проєкт</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker"><a href="index.html">Головна</a> / Безпека даних</p>
+        <h1>Безпека даних в Інтернеті речей</h1>
+        <p class="lead">Кожен розумний пристрій — це маленький комп'ютер з доступом до вашої домашньої мережі. І часто — найслабше місце в ній. Розбираємося, чому так і як захиститися.</p>
+        <div class="btns">
+          <a class="btn main" href="#checklist-sec">Перевірити свій дім</a>
+          <a class="btn" href="#quiz-sec">Пройти тест</a>
+        </div>
+      </div>
+      <figure>
+        <img src="media/security.svg" width="800" height="580" alt="Ліворуч вразлива камера зі старою прошивкою і паролем admin/admin, праворуч захищений пристрій — замок, унікальний пароль, оновлена прошивка, шифрування">
+      </figure>
+    </div>
+  </div>
+
+  <section id="why">
+    <div class="wrap">
+      <h2>Чому розумні пристрої — легка мішень</h2>
+      <p>Виробники дешевих пристроїв часто економлять на безпеці. Проєкт OWASP, що вивчає вразливості, ставить на перше місце у своєму списку загроз IoT саме слабкі та «зашиті» паролі.</p>
+      <div class="grid">
+        <div><h3>Паролі за замовчуванням</h3><p>Тисячі камер продаються з логіном і паролем «admin / admin». Списки таких паролів є в інтернеті, а більшість людей їх не змінює.</p></div>
+        <div><h3>Застарілі прошивки</h3><p>Виробник може роками не випускати оновлень, а відомі «діри» лишаються відчиненими. Роутер служить 5–10 років — і весь цей час має отримувати виправлення.</p></div>
+        <div><h3>Незашифрований трафік</h3><p>Деякі пристрої передають дані відкритим текстом. Будь-хто в тій самій мережі може їх перехопити.</p></div>
+        <div><h3>Слабке «залізо»</h3><p>У лампочці чи датчику немає ресурсів для антивірусу. Користувач навіть не помітить, що пристрій заражено.</p></div>
+        <div><h3>Зайві функції</h3><p>Віддалений доступ, відкриті порти, автоматичне налаштування UPnP і ввімкнений мікрофон — усе, що не використовується, є додатковою дверцятою для зловмисника.</p></div>
+        <div><h3>Хмара виробника</h3><p>Дані зберігаються на чужих серверах. Якщо зламають виробника, витечуть записи тисяч клієнтів одночасно.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" class="alt">
+    <div class="wrap">
+      <h2>Що пристрої знають про вас</h2>
+      <p>Окремо кожен шматочок даних здається невинним. Разом вони розповідають про ваше життя більше, ніж щоденник.</p>
+      <table class="stack">
+        <thead><tr><th>Пристрій</th><th>Які дані збирає</th><th>Що з них можна дізнатися</th></tr></thead>
+        <tbody>
+          <tr><td>Камера, відеодзвінок</td><td>Відео і звук</td><td>Хто живе в домі, коли приходить і йде</td></tr>
+          <tr><td>Голосовий асистент</td><td>Голосові запити</td><td>Інтереси, плани, імена рідних, покупки</td></tr>
+          <tr><td>Робот-пилосос</td><td>Карту приміщення</td><td>Площу і планування житла, розташування меблів</td></tr>
+          <tr><td>Розумний годинник</td><td>Пульс, сон, кроки, GPS</td><td>Стан здоров'я, маршрути, де ви буваєте</td></tr>
+          <tr><td>Розумний лічильник</td><td>Споживання енергії щогодини</td><td>Коли вдома нікого немає — цінна інформація для злодія</td></tr>
+          <tr><td>Розумний телевізор</td><td>Що і коли дивляться</td><td>Вподобання для реклами, розклад родини</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <h2>Реальні випадки</h2>
+      <div class="intro">
+        <figure>
+          <img src="media/botnet.svg" width="800" height="480" alt="Схема ботнету: зловмисник шукає пристрої з паролем admin, заражені камери й роутери разом надсилають мільйони запитів на сервер сайту, і той перестає працювати" loading="lazy">
+          <figcaption>Як працює ботнет: тисячі заражених пристроїв атакують одну ціль одночасно.</figcaption>
+        </figure>
+        <div>
+          <h3>Ботнет Mirai, 2016</h3>
+          <p>Шкідлива програма Mirai сканувала інтернет і заходила на камери, роутери й відеореєстратори, перебираючи кілька десятків стандартних паролів. Так вона заразила сотні тисяч пристроїв.</p>
+          <p>21 жовтня 2016 року ця «армія» атакувала компанію Dyn, яка забезпечувала роботу DNS — «телефонної книги» інтернету. На кілька годин стали недоступні Twitter, Netflix, Reddit, GitHub та інші сайти.</p>
+          <p>Власники камер навіть не підозрювали, що їхні пристрої беруть участь в атаці.</p>
+        </div>
+      </div>
+      <div class="grid">
+        <div><h3>Автомобіль Jeep, 2015</h3><p>Дослідники безпеки віддалено, через мультимедійну систему, керували Jeep Cherokee на трасі: вмикали двірники, радіо і навіть вимикали двигун. Виробник відкликав 1,4 млн автомобілів для оновлення.</p></div>
+        <div><h3>Акваріум у казино, 2017</h3><p>Хакери проникли в мережу казино через розумний термометр в акваріумі, а звідти дісталися до бази даних клієнтів. Найменший пристрій став входом до найцінніших даних.</p></div>
+        <div><h3>Камери Ring, 2019</h3><p>Зловмисники входили в домашні камери, використовуючи паролі, що витекли з інших сайтів, і розмовляли з дітьми через динамік. Після цього компанія зробила двофакторний вхід обов'язковим.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="checklist-sec" class="alt">
+    <div class="wrap">
+      <h2>Чекліст: наскільки захищений ваш дім</h2>
+      <p>Позначте, що вже зроблено у вашій родині. Відповіді зберігаються лише у вашому браузері.</p>
+      <div class="intro">
+        <ul class="checklist" id="checklist">
+          <li><label><input type="checkbox" id="c1"><span><b>Змінено паролі за замовчуванням</b>На роутері, камерах і всіх пристроях.</span></label></li>
+          <li><label><input type="checkbox" id="c2"><span><b>Для кожного сервісу — свій пароль</b>Довгий, з менеджером паролів, без повторів.</span></label></li>
+          <li><label><input type="checkbox" id="c3"><span><b>Увімкнено двофакторний вхід</b>Код із застосунку або SMS на додачу до пароля.</span></label></li>
+          <li><label><input type="checkbox" id="c4"><span><b>Прошивки оновлюються</b>Увімкнено автооновлення або ви перевіряєте їх щомісяця.</span></label></li>
+          <li><label><input type="checkbox" id="c5"><span><b>Окрема Wi-Fi для розумних пристроїв</b>Гостьова мережа, щоб зламана лампа не дісталася до ноутбука.</span></label></li>
+          <li><label><input type="checkbox" id="c6"><span><b>На роутері WPA2 або WPA3</b>Без відкритої мережі і без застарілого WEP.</span></label></li>
+          <li><label><input type="checkbox" id="c7"><span><b>Вимкнено зайве</b>UPnP, віддалений доступ і мікрофон, якщо вони не потрібні.</span></label></li>
+          <li><label><input type="checkbox" id="c8"><span><b>Перевірено дозволи застосунків</b>Застосунку лампи не потрібен доступ до контактів.</span></label></li>
+          <li><label><input type="checkbox" id="c9"><span><b>Пристрої відомих виробників</b>Які обіцяють оновлення безпеки на кілька років.</span></label></li>
+          <li><label><input type="checkbox" id="c10"><span><b>Скидання перед продажем</b>Пристрій повертають до заводських налаштувань і видаляють з акаунта.</span></label></li>
+        </ul>
+        <div class="panel" style="position:sticky;top:90px">
+          <div class="score" id="score"><b>0 з 10</b><span>Почніть позначати пункти ліворуч.</span></div>
+          <div class="meter"><i id="meter"></i></div>
+          <p class="note" style="margin-top:14px">Найважливіші пункти — перші три: вони захистили б від атаки Mirai і від зламу камер Ring.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="laws">
+    <div class="wrap">
+      <h2>Закони, що захищають користувачів</h2>
+      <ol class="timeline">
+        <li><time>2010</time><p><b>Україна.</b> Закон «Про захист персональних даних» визначає, як можна збирати й обробляти інформацію про людину.</p></li>
+        <li><time>2018</time><p><b>Європейський Союз.</b> Регламент GDPR: компанії мають пояснювати, які дані збирають, і видаляти їх на вимогу людини. Штрафи — до 4 % світового обороту.</p></li>
+        <li class="hot"><time>2024</time><p><b>Велика Британія.</b> Закон PSTI забороняє продавати пристрої з однаковими паролями за замовчуванням і зобов'язує виробників повідомляти, скільки років пристрій отримуватиме оновлення.</p></li>
+        <li><time>2024–27</time><p><b>Європейський Союз.</b> Акт про кіберстійкість (Cyber Resilience Act) набув чинності у грудні 2024 року. З 2027-го всі «розумні» товари в ЄС мають бути безпечними за замовчуванням і отримувати оновлення.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="quiz-sec" class="alt">
+    <div class="wrap">
+      <h2>Перевір себе</h2>
+      <p>Чотири запитання за матеріалами сайту. Відповідь з'являється одразу після вибору.</p>
+      <form class="quiz" id="quiz">
+        <fieldset data-a="b" data-why="Кевін Ештон, 1999 рік — він працював із RFID-мітками для товарів.">
+          <legend>1. Хто вперше вжив вираз «Інтернет речей»?</legend>
+          <div class="opts">
+            <label class="check"><input type="radio" name="q1" id="q1a" value="a">Білл Гейтс, 1995</label>
+            <label class="check"><input type="radio" name="q1" id="q1b" value="b">Кевін Ештон, 1999</label>
+            <label class="check"><input type="radio" name="q1" id="q1c" value="c">Ілон Маск, 2010</label>
+          </div>
+          <p class="res" aria-live="polite"></p>
+        </fieldset>
+        <fieldset data-a="b" data-why="Mirai перебирав стандартні паролі на кшталт admin/admin.">
+          <legend>2. Що найбільше допомогло ботнету Mirai заразити сотні тисяч пристроїв?</legend>
+          <div class="opts">
+            <label class="check"><input type="radio" name="q2" id="q2a" value="a">Слабкі процесори в камерах</label>
+            <label class="check"><input type="radio" name="q2" id="q2b" value="b">Паролі за замовчуванням</label>
+            <label class="check"><input type="radio" name="q2" id="q2c" value="c">Bluetooth</label>
+          </div>
+          <p class="res" aria-live="polite"></p>
+        </fieldset>
+        <fieldset data-a="c" data-why="Окрема мережа ізолює розумні пристрої: зламана лампа не дістанеться до ноутбука чи телефона.">
+          <legend>3. Навіщо підключати розумні пристрої до окремої Wi-Fi мережі?</legend>
+          <div class="opts">
+            <label class="check"><input type="radio" name="q3" id="q3a" value="a">Щоб інтернет був швидшим</label>
+            <label class="check"><input type="radio" name="q3" id="q3b" value="b">Так вимагає закон</label>
+            <label class="check"><input type="radio" name="q3" id="q3c" value="c">Щоб зламаний пристрій не дістався до інших</label>
+          </div>
+          <p class="res" aria-live="polite"></p>
+        </fieldset>
+        <fieldset data-a="a" data-why="Matter — спільний стандарт, який з 2022 року підтримують найбільші виробники.">
+          <legend>4. Який стандарт створено, щоб пристрої різних брендів працювали разом?</legend>
+          <div class="opts">
+            <label class="check"><input type="radio" name="q4" id="q4a" value="a">Matter</label>
+            <label class="check"><input type="radio" name="q4" id="q4b" value="b">MP3</label>
+            <label class="check"><input type="radio" name="q4" id="q4c" value="c">HDMI</label>
+          </div>
+          <p class="res" aria-live="polite"></p>
+        </fieldset>
+        <p class="score" id="quiz-total"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="about">
+      <h4>Інтернет речей: як мережі змінюють побут</h4>
+      <p>Навчальний сайт про концепцію IoT, розумний дім, розумне місто і безпеку даних.</p>
+    </div>
+    <nav aria-label="Карта сайту">
+      <h4>Сторінки</h4>
+      <a href="index.html">Головна</a>
+      <a href="smart-home.html">Розумний дім</a>
+      <a href="smart-city.html">Розумне місто</a>
+      <a href="security.html">Безпека даних</a>
+      <a href="about.html">Про проєкт</a>
+    </nav>
+    <div>
+      <h4>Медіа</h4>
+      <p>Відео — на головній<br>Аудіо — у розділі «Розумний дім»<br>7 ілюстрацій на всіх сторінках</p>
+    </div>
+    <p class="copy">Шкільний проєкт, 2026. Зроблено на HTML і CSS.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

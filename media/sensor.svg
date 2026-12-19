@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Golos Text, Segoe UI, Arial, sans-serif">
+  <title>Плата розумного пристрою: датчик, мікроконтролер, радіомодуль, живлення і виконавчий механізм</title>
+  <rect width="800" height="460" fill="#d8d8d4"/>
+  <!-- плата -->
+  <rect x="230" y="70" width="340" height="330" rx="10" fill="#fff" stroke="#111" stroke-width="3"/>
+  <circle cx="248" cy="88" r="6" fill="none" stroke="#111" stroke-width="2"/><circle cx="552" cy="88" r="6" fill="none" stroke="#111" stroke-width="2"/>
+  <circle cx="248" cy="382" r="6" fill="none" stroke="#111" stroke-width="2"/><circle cx="552" cy="382" r="6" fill="none" stroke="#111" stroke-width="2"/>
+  <!-- доріжки -->
+  <g stroke="#9a9a95" stroke-width="3" fill="none">
+    <path d="M350 140 H390 V190"/><path d="M360 330 H400 V290"/><path d="M470 210 H490 V160"/><path d="M470 270 H490 V300"/><path d="M300 180 V230 H370"/><path d="M305 290 V250 H370"/>
+  </g>
+  <!-- датчик -->
+  <rect x="250" y="100" width="100" height="80" rx="6" fill="#ececea" stroke="#111" stroke-width="2.5"/>
+  <g stroke="#111" stroke-width="2.5" fill="none"><path d="M292 112 V150 A10 10 0 1 0 308 150 V112 A8 8 0 0 0 292 112 Z"/></g>
+  <circle cx="300" cy="157" r="7" fill="#ffe600" stroke="#111" stroke-width="2"/>
+  <path d="M300 152 V126" stroke="#111" stroke-width="3"/>
+  <!-- мікроконтролер -->
+  <g stroke="#111" stroke-width="2.5">
+    <path d="M380 190 v-10 M400 190 v-10 M420 190 v-10 M440 190 v-10 M460 190 v-10 M380 290 v10 M400 290 v10 M420 290 v10 M440 290 v10 M460 290 v10 M370 200 h-10 M370 220 h-10 M370 240 h-10 M370 260 h-10 M370 280 h-10 M470 200 h10 M470 220 h10 M470 240 h10 M470 260 h10 M470 280 h10"/>
+    <rect x="370" y="190" width="100" height="100" rx="4" fill="#111"/>
+  </g>
+  <text x="420" y="246" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">MCU</text>
+  <circle cx="384" cy="204" r="4" fill="#ffe600"/>
+  <!-- радіомодуль -->
+  <rect x="450" y="90" width="100" height="70" rx="4" fill="#ececea" stroke="#111" stroke-width="2.5"/>
+  <path d="M470 100 H530 V112 H476 V124 H530 V136 H476 V148" fill="none" stroke="#111" stroke-width="2.5"/>
+  <g fill="none" stroke="#111" stroke-width="2.5"><path d="M548 60 A20 20 0 0 1 572 84 M548 44 A36 36 0 0 1 588 84"/></g>
+  <circle cx="548" cy="84" r="6" fill="#ffe600" stroke="#111" stroke-width="2"/>
+  <!-- живлення -->
+  <rect x="250" y="290" width="110" height="80" rx="8" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <rect x="268" y="306" width="74" height="48" rx="4" fill="#111"/>
+  <rect x="270" y="308" width="44" height="44" fill="#ffe600"/>
+  <path d="M342 322 h6 v16 h-6" fill="#111" stroke="#111" stroke-width="2"/>
+  <!-- реле -->
+  <rect x="450" y="300" width="100" height="70" rx="4" fill="#ececea" stroke="#111" stroke-width="2.5"/>
+  <path d="M470 352 H490 L515 330 M520 352 H530" fill="none" stroke="#111" stroke-width="3"/>
+  <circle cx="490" cy="352" r="4" fill="#111"/><circle cx="520" cy="352" r="4" fill="#111"/>
+
+  <!-- виноски -->
+  <g stroke="#111" stroke-width="1.5" fill="none">
+    <path d="M250 140 H200"/><path d="M250 330 H200"/>
+    <path d="M588 70 H610"/><path d="M480 240 H610"/><path d="M550 335 H610"/>
+  </g>
+  <g fill="#111">
+    <text x="16" y="132" font-size="18" font-weight="700">Датчик</text>
+    <text x="16" y="154" font-size="13">температура, рух, світло</text>
+    <text x="16" y="322" font-size="18" font-weight="700">Живлення</text>
+    <text x="16" y="344" font-size="13">батарея на роки або мережа</text>
+    <text x="618" y="62" font-size="18" font-weight="700">Радіомодуль</text>
+    <text x="618" y="84" font-size="13">Wi-Fi, Bluetooth, Zigbee</text>
+    <text x="618" y="232" font-size="18" font-weight="700">Мікроконтролер</text>
+    <text x="618" y="254" font-size="13">крихітний комп'ютер</text>
+    <text x="618" y="272" font-size="13">з прошивкою</text>
+    <text x="618" y="327" font-size="18" font-weight="700">Виконавчий</text>
+    <text x="618" y="349" font-size="18" font-weight="700">механізм</text>
+    <text x="618" y="371" font-size="13">реле, мотор, клапан</text>
+  </g>
+</svg>

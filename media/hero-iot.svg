@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" font-family="Golos Text, Segoe UI, Arial, sans-serif">
+  <title>Різні речі підключені до однієї хмари: лампа, термостат, камера, годинник, авто, світлофор, чайник і телефон</title>
+  <rect width="800" height="580" fill="#d8d8d4"/>
+  <!-- фонова сітка -->
+  <g stroke="#c6c6c1" stroke-width="1">
+    <path d="M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800M0 480H800M80 0V580M160 0V580M240 0V580M320 0V580M400 0V580M480 0V580M560 0V580M640 0V580M720 0V580"/>
+  </g>
+  <!-- зв'язки до хмари -->
+  <g stroke="#111" stroke-width="2.5" stroke-dasharray="7 7" fill="none">
+    <path d="M128 110 L400 290"/><path d="M400 80 L400 230"/><path d="M672 110 L400 290"/>
+    <path d="M712 300 L470 290"/><path d="M660 480 L400 300"/><path d="M400 500 L400 320"/>
+    <path d="M140 480 L400 300"/><path d="M88 300 L330 290"/>
+  </g>
+  <!-- пакети даних -->
+  <g fill="#ffe600" stroke="#111" stroke-width="2">
+    <circle cx="246" cy="188" r="7"/><circle cx="400" cy="160" r="7"/><circle cx="560" cy="184" r="7"/>
+    <circle cx="590" cy="295" r="7"/><circle cx="540" cy="397" r="7"/><circle cx="400" cy="420" r="7"/>
+    <circle cx="262" cy="396" r="7"/><circle cx="200" cy="295" r="7"/>
+  </g>
+  <!-- хмара -->
+  <path d="M322 330 H478 A44 44 0 0 0 482 242 A62 62 0 0 0 366 222 A42 42 0 0 0 318 278 A26 26 0 0 0 322 330 Z" fill="#fff" stroke="#111" stroke-width="3"/>
+  <text x="402" y="286" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Хмара</text>
+  <text x="402" y="310" text-anchor="middle" font-size="14" fill="#333">обробка даних</text>
+
+  <!-- пристрої -->
+  <g stroke="#111" stroke-width="3" fill="#fff">
+    <circle cx="128" cy="110" r="50"/><circle cx="400" cy="80" r="50"/><circle cx="672" cy="110" r="50"/>
+    <circle cx="712" cy="300" r="50"/><circle cx="660" cy="480" r="50"/><circle cx="400" cy="500" r="50"/>
+    <circle cx="140" cy="480" r="50"/><circle cx="88" cy="300" r="50"/>
+  </g>
+  <!-- лампа -->
+  <g transform="translate(128 106)" stroke="#111" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M-15 6 A21 21 0 1 1 15 6 C11 10 10 14 10 18 H-10 C-10 14 -11 10 -15 6 Z" fill="#ffe600"/>
+    <path d="M-9 24 H9 M-7 30 H7" fill="none"/>
+    <path d="M-30 -22 l-7 -5 M30 -22 l7 -5 M0 -32 v-8" fill="none"/>
+  </g>
+  <!-- термостат -->
+  <g transform="translate(400 80)">
+    <circle r="28" fill="#111"/><circle r="22" fill="none" stroke="#ffe600" stroke-width="3" stroke-dasharray="90 200" transform="rotate(130)"/>
+    <text y="7" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">21°</text>
+  </g>
+  <!-- камера -->
+  <g transform="translate(672 110)" stroke="#111" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="-28" y="-18" width="46" height="30" rx="6" fill="#fff"/>
+    <circle cx="-8" cy="-3" r="9" fill="#111"/><circle cx="-8" cy="-3" r="3" fill="#ffe600" stroke="none"/>
+    <path d="M18 -8 L30 -14 V8 L18 2 Z" fill="#fff"/>
+    <path d="M-6 12 V26 M-18 26 H6" fill="none"/>
+  </g>
+  <!-- годинник -->
+  <g transform="translate(712 300)" stroke="#111" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M-11 -20 V-36 H11 V-20 M-11 20 V36 H11 V20" fill="#bdbdb8"/>
+    <rect x="-18" y="-22" width="36" height="44" rx="9" fill="#111"/>
+    <polyline points="-12,2 -6,2 -3,-8 2,10 5,0 12,0" fill="none" stroke="#ffe600" stroke-width="2.5"/>
+  </g>
+  <!-- авто -->
+  <g transform="translate(660 484)" stroke="#111" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M-34 6 V-6 L-24 -8 L-14 -22 H14 L24 -8 L34 -5 V6 Z" fill="#fff"/>
+    <path d="M-11 -18 H-2 V-8 H-19 Z M2 -18 H11 L17 -8 H2 Z" fill="#111" stroke="none"/>
+    <circle cx="-20" cy="7" r="7" fill="#111"/><circle cx="20" cy="7" r="7" fill="#111"/>
+    <path d="M-8 -32 a12 12 0 0 1 16 0" fill="none" stroke-width="2"/>
+  </g>
+  <!-- світлофор -->
+  <g transform="translate(400 500)" stroke="#111" stroke-width="2.5">
+    <rect x="-13" y="-34" width="26" height="62" rx="6" fill="#111"/>
+    <circle cy="-21" r="6" fill="#555"/><circle cy="-3" r="6" fill="#ffe600"/><circle cy="15" r="6" fill="#555"/>
+    <path d="M0 28 V38" fill="none"/>
+  </g>
+  <!-- чайник -->
+  <g transform="translate(140 484)" stroke="#111" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M-22 18 L-17 -16 H17 L22 18 Z" fill="#fff"/>
+    <path d="M17 -10 C30 -10 30 12 19 12" fill="none"/>
+    <path d="M-17 -8 L-30 -18" fill="none"/>
+    <path d="M-10 -16 V-22 H10 V-16" fill="#111"/>
+    <rect x="-8" y="0" width="16" height="7" fill="#ffe600"/>
+    <path d="M-26 24 H26" fill="none"/>
+  </g>
+  <!-- телефон -->
+  <g transform="translate(88 300)" stroke="#111" stroke-width="2.5">
+    <rect x="-17" y="-29" width="34" height="58" rx="6" fill="#111"/>
+    <rect x="-12" y="-20" width="24" height="9" fill="#ffe600" stroke="none"/>
+    <rect x="-12" y="-6" width="24" height="5" fill="#fff" stroke="none"/>
+    <rect x="-12" y="3" width="16" height="5" fill="#fff" stroke="none"/>
+  </g>
+
+  <!-- підписи -->
+  <g font-size="17" font-weight="600" fill="#111" text-anchor="middle">
+    <text x="128" y="186">Лампа</text>
+    <text x="490" y="86" text-anchor="start">Термостат</text>
+    <text x="672" y="186">Камера</text>
+    <text x="712" y="376">Годинник</text>
+    <text x="660" y="558">Авто</text>
+    <text x="462" y="506" text-anchor="start">Світлофор</text>
+    <text x="140" y="558">Чайник</text>
+    <text x="88" y="376">Телефон</text>
+  </g>
+</svg>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Про проєкт — Інтернет речей</title>
+  <meta name="claude:search" content="Сторінка про шкільний вебпроєкт «Інтернет речей»: мета і завдання, карта сайту, етапи роботи, перевірка вимог (багатосторінковий сайт, відео, аудіо, зображення), словник термінів, команда і джерела.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M6 7l5 5M24 8l-5 4M7 24l4-5M24 23l-5-4" stroke="currentColor" stroke-width="2"/><circle cx="4" cy="5" r="3" fill="currentColor"/><circle cx="26" cy="6" r="3" fill="currentColor"/><circle cx="5" cy="26" r="3" fill="currentColor"/><circle cx="26" cy="25" r="3" fill="currentColor"/><circle cx="15" cy="15" r="6" fill="#ffe600" stroke="currentColor" stroke-width="2.5"/></svg>
+      Інтернет речей
+    </a>
+    <nav class="menu" aria-label="Головне меню">
+      <a href="index.html">Головна</a>
+      <a href="smart-home.html">Розумний дім</a>
+      <a href="smart-city.html">Розумне місто</a>
+      <a href="security.html">Безпека даних</a>
+      <a href="about.html" aria-current="page">Про проєкт</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker"><a href="index.html">Головна</a> / Про проєкт</p>
+        <h1>Про проєкт</h1>
+        <p class="lead"><b>Тема:</b> «Інтернет речей (IoT): як мережі змінюють побут». Сайт пояснює концепцію IoT, показує приклади розумних пристроїв удома та в місті і розповідає про проблеми безпеки даних.</p>
+        <p><b>Мета</b> — простою мовою показати, як працює технологія, якою ми користуємося щодня, і навчити користуватися нею безпечно.</p>
+      </div>
+      <div class="panel">
+        <h3>Карта сайту</h3>
+        <div class="sitemap">
+          <a class="root" href="index.html">Головна<small style="color:#333">концепція IoT і відео</small></a>
+          <div class="stem"></div>
+          <div class="kids">
+            <a href="smart-home.html">Розумний дім<small>пристрої, симулятор, аудіо</small></a>
+            <a href="smart-city.html">Розумне місто<small>транспорт, приклади міст</small></a>
+            <a href="security.html">Безпека даних<small>загрози, чекліст, тест</small></a>
+            <a href="about.html">Про проєкт<small>етапи, словник, джерела</small></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="tasks">
+    <div class="wrap">
+      <div class="intro">
+        <div>
+          <h2>Завдання проєкту</h2>
+          <ul>
+            <li>Пояснити, що таке Інтернет речей і з яких рівнів складається IoT-система.</li>
+            <li>Показати приклади розумного дому та розумного міста, зокрема з України.</li>
+            <li>Розповісти про реальні випадки зламу і про те, які дані збирають пристрої.</li>
+            <li>Дати практичні поради, як захистити свій дім.</li>
+            <li>Інтегрувати в сайт зображення, відео- та аудіофрагмент.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Інструменти</h2>
+          <ul>
+            <li><b>HTML5</b> — структура п'яти сторінок, теги <code>&lt;video&gt;</code> і <code>&lt;audio&gt;</code>.</li>
+            <li><b>CSS3</b> — спільний файл <code>style.css</code>, меню та макет на <b>Flexbox</b> і Grid, світла й темна теми.</li>
+            <li><b>JavaScript</b> — симулятор розумного дому, чекліст, тест, переходи за розділами відео та аудіо.</li>
+            <li><b>SVG</b> — 7 векторних ілюстрацій, намальованих для сайту.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stages" class="alt">
+    <div class="wrap">
+      <h2>Як ми працювали</h2>
+      <div class="steps">
+        <div><h3>Підготовка</h3><p>Обрали тему, виділили підтеми, намалювали карту сайту, зібрали тексти й медіа.</p></div>
+        <div><h3>Структура і дизайн</h3><p>Створили index.html, style.css і папку media. Визначили шрифти, кольори, шапку і підвал.</p></div>
+        <div><h3>Наповнення і медіа</h3><p>Розмістили тексти й зображення, вбудували відео й аудіо, додали стилі на Flexbox.</p></div>
+        <div><h3>Тестування</h3><p>Перевірили посилання, роботу плеєрів, текст на помилки й вигляд на телефоні.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="check">
+    <div class="wrap">
+      <h2>Відповідність вимогам</h2>
+      <table class="stack">
+        <thead><tr><th>Вимога</th><th>Виконано</th><th>Де на сайті</th></tr></thead>
+        <tbody>
+          <tr><td>Багатосторінковий сайт</td><td>5 сторінок, спільне меню</td><td><a href="index.html">усі сторінки</a></td></tr>
+          <tr><td>Відеофрагмент до 3 хв</td><td>1:20, тег &lt;video controls&gt;</td><td><a href="index.html#video">Головна → Відео</a></td></tr>
+          <tr><td>Аудіофрагмент до 2 хв</td><td>1:30, тег &lt;audio controls&gt;</td><td><a href="smart-home.html#audio">Розумний дім → Аудіо</a></td></tr>
+          <tr><td>5–10 зображень</td><td>7 ілюстрацій</td><td>у шапці кожної сторінки і в розділах</td></tr>
+          <tr><td>Flexbox у меню та на сторінці</td><td>меню, кроки, підвал, кнопки</td><td><code>style.css</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="glossary" class="alt">
+    <div class="wrap">
+      <h2>Словник термінів</h2>
+      <dl class="gloss">
+        <dt>IoT</dt><dd>Internet of Things, Інтернет речей — мережа предметів із датчиками і зв'язком.</dd>
+        <dt>Датчик (сенсор)</dt><dd>Елемент, що вимірює фізичну величину: температуру, світло, рух, тиск.</dd>
+        <dt>Виконавчий механізм</dt><dd>Актуатор: реле, мотор чи клапан, які виконують команду.</dd>
+        <dt>Мікроконтролер</dt><dd>Мініатюрний комп'ютер на одному чипі, що керує пристроєм.</dd>
+        <dt>Прошивка</dt><dd>Програма, вбудована в пристрій виробником; її треба оновлювати.</dd>
+        <dt>Хаб (шлюз)</dt><dd>Пристрій, що з'єднує датчики Zigbee чи Thread з домашньою мережею та інтернетом.</dd>
+        <dt>Хмара</dt><dd>Сервери в інтернеті, де дані зберігаються і обробляються.</dd>
+        <dt>Сценарій</dt><dd>Правило автоматизації «ЯКЩО подія — ТО дія».</dd>
+        <dt>Ботнет</dt><dd>Мережа заражених пристроїв, якими зловмисник керує віддалено.</dd>
+        <dt>Шифрування</dt><dd>Перетворення даних так, щоб прочитати їх міг лише той, хто має ключ.</dd>
+        <dt>Двофакторна автентифікація</dt><dd>Вхід за паролем і додатковим кодом, наприклад із застосунку.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <div class="intro">
+        <div>
+          <h2>Команда</h2>
+          <table class="stack">
+            <thead><tr><th>Учасник</th><th>Роль</th></tr></thead>
+            <tbody>
+              <tr><td><span class="blank">ім'я та прізвище</span></td><td>тексти і структура сторінок</td></tr>
+              <tr><td><span class="blank">ім'я та прізвище</span></td><td>дизайн, HTML і CSS</td></tr>
+              <tr><td><span class="blank">ім'я та прізвище</span></td><td>зображення, відео й аудіо</td></tr>
+              <tr><td><span class="blank">ім'я та прізвище</span></td><td>тестування і презентація</td></tr>
+            </tbody>
+          </table>
+          <p class="note" style="margin-top:12px">Клас: <span class="blank">&nbsp;</span> Вчитель: <span class="blank">&nbsp;</span></p>
+        </div>
+        <div>
+          <h2>Джерела</h2>
+          <ul>
+            <li><a href="https://uk.wikipedia.org/wiki/Інтернет_речей">Інтернет речей — Вікіпедія</a></li>
+            <li><a href="https://iot-analytics.com/">IoT Analytics — дослідження ринку IoT</a></li>
+            <li><a href="https://owasp.org/www-project-internet-of-things/">OWASP Internet of Things Project</a></li>
+            <li><a href="https://www.cloudflare.com/learning/ddos/glossary/mirai-botnet/">Cloudflare: що таке ботнет Mirai</a></li>
+            <li><a href="https://www.enisa.europa.eu/">ENISA — Агентство ЄС з кібербезпеки</a></li>
+            <li><a href="https://csa-iot.org/all-solutions/matter/">Connectivity Standards Alliance: стандарт Matter</a></li>
+          </ul>
+          <p class="note">Ілюстрації, відео та аудіо створені спеціально для цього проєкту.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="about">
+      <h4>Інтернет речей: як мережі змінюють побут</h4>
+      <p>Навчальний сайт про концепцію IoT, розумний дім, розумне місто і безпеку даних.</p>
+    </div>
+    <nav aria-label="Карта сайту">
+      <h4>Сторінки</h4>
+      <a href="index.html">Головна</a>
+      <a href="smart-home.html">Розумний дім</a>
+      <a href="smart-city.html">Розумне місто</a>
+      <a href="security.html">Безпека даних</a>
+      <a href="about.html">Про проєкт</a>
+    </nav>
+    <div>
+      <h4>Медіа</h4>
+      <p>Відео — на головній<br>Аудіо — у розділі «Розумний дім»<br>7 ілюстрацій на всіх сторінках</p>
+    </div>
+    <p class="copy">Шкільний проєкт, 2026. Зроблено на HTML і CSS.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

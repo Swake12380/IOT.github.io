@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" font-family="Golos Text, Segoe UI, Arial, sans-serif">
+  <title>Розріз розумного будинку: спальня, вітальня, кухня, передпокій і комора з підключеними пристроями</title>
+  <rect width="800" height="580" fill="#d8d8d4"/>
+  <rect y="510" width="800" height="70" fill="#c2c2bd"/>
+  <!-- дах і стіни -->
+  <g stroke="#111" stroke-width="4" stroke-linejoin="round">
+    <path d="M50 206 L400 46 L750 206 Z" fill="#111"/>
+    <rect x="80" y="200" width="640" height="310" fill="#fff"/>
+  </g>
+  <g stroke="#111" stroke-width="3">
+    <path d="M80 355 H720 M400 200 V355 M300 355 V510 M560 355 V510"/>
+  </g>
+  <!-- сонячна панель на даху -->
+  <g transform="rotate(-24.5 500 120)"><rect x="470" y="104" width="120" height="30" fill="#555" stroke="#ffe600" stroke-width="2"/><path d="M500 104V134M530 104V134M560 104V134M470 119H590" stroke="#888" stroke-width="1.5"/></g>
+
+  <g font-size="13" fill="#666" font-weight="600">
+    <text x="92" y="222">СПАЛЬНЯ</text><text x="412" y="222">ВІТАЛЬНЯ</text>
+    <text x="92" y="376">КУХНЯ</text><text x="312" y="376">ПЕРЕДПОКІЙ</text><text x="572" y="376">КОМОРА</text>
+  </g>
+
+  <!-- Спальня: вікно з жалюзі, ліжко, лампа -->
+  <g stroke="#111" stroke-width="2.5">
+    <rect x="110" y="236" width="80" height="76" fill="#e9f0f2"/>
+    <path d="M110 248H190M110 258H190M110 268H190M110 278H190" stroke-width="2"/>
+    <rect x="186" y="236" width="10" height="12" fill="#ffe600"/>
+    <path d="M300 200 V232" />
+    <circle cx="300" cy="245" r="13" fill="#ffe600"/>
+    <path d="M222 352 V318 H380 V352 M222 334 H380" fill="none"/>
+    <rect x="228" y="306" width="40" height="14" rx="4" fill="#fff"/>
+  </g>
+  <!-- Вітальня: термостат, колонка, ТВ, диван -->
+  <g stroke="#111" stroke-width="2.5">
+    <circle cx="440" cy="268" r="17" fill="#111"/>
+    <rect x="566" y="238" width="128" height="74" fill="#111"/>
+    <path d="M630 312 V322 M610 322 H650" fill="none"/>
+    <rect x="502" y="300" width="30" height="50" rx="8" fill="#fff"/>
+    <ellipse cx="517" cy="302" rx="12" ry="3" fill="#ffe600"/>
+    <path d="M560 352 V334 H700 V352 M560 334 V322 H700 V334" fill="#d8d8d4"/>
+  </g>
+  <text x="440" y="273" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">21°</text>
+  <rect x="576" y="248" width="44" height="10" fill="#ffe600"/>
+  <!-- Кухня: холодильник, стільниця, чайник -->
+  <g stroke="#111" stroke-width="2.5">
+    <rect x="100" y="388" width="66" height="122" fill="#fff"/>
+    <path d="M100 430 H166 M158 404 V420 M158 440 V470" fill="none"/>
+    <rect x="112" y="398" width="34" height="22" fill="#ffe600"/>
+    <rect x="182" y="456" width="108" height="54" fill="#d8d8d4"/>
+    <path d="M206 456 L210 428 H236 L240 456 Z" fill="#fff"/>
+    <path d="M236 434 C248 434 248 450 238 450" fill="none"/>
+  </g>
+  <!-- Передпокій: двері з замком, відеодзвінок, датчик руху, робот-пилосос -->
+  <g stroke="#111" stroke-width="2.5">
+    <rect x="318" y="398" width="62" height="112" fill="#d8d8d4"/>
+    <rect x="364" y="446" width="10" height="18" rx="2" fill="#ffe600"/>
+    <rect x="392" y="418" width="16" height="26" rx="3" fill="#111"/>
+    <circle cx="400" cy="428" r="4" fill="#ffe600" stroke="none"/>
+    <path d="M528 356 V364 H548 V356" fill="#fff"/>
+    <ellipse cx="480" cy="500" rx="40" ry="10" fill="#111"/>
+    <ellipse cx="480" cy="494" rx="40" ry="10" fill="#fff"/>
+    <circle cx="480" cy="492" r="5" fill="#ffe600"/>
+  </g>
+  <path d="M538 366 L512 400 M538 366 L564 400" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- Комора: бойлер, роутер, датчик протікання -->
+  <g stroke="#111" stroke-width="2.5">
+    <rect x="652" y="388" width="50" height="66" rx="6" fill="#fff"/>
+    <path d="M677 454 V470" fill="none"/>
+    <rect x="588" y="452" width="52" height="16" rx="3" fill="#111"/>
+    <path d="M596 452 L590 432 M632 452 L638 432" fill="none"/>
+    <ellipse cx="688" cy="502" rx="14" ry="5" fill="#ffe600"/>
+  </g>
+  <!-- радіохвилі від роутера -->
+  <g fill="none" stroke="#111" stroke-width="2">
+    <path d="M598 422 A22 22 0 0 1 630 422"/><path d="M590 412 A34 34 0 0 1 638 412"/>
+  </g>
+  <path d="M676 510 q4 -8 0 -14 M698 510 q4 -8 0 -14" fill="none" stroke="#111" stroke-width="1.5"/>
+
+  <!-- підписи з виносками -->
+  <g stroke="#111" stroke-width="1.5" fill="none">
+    <path d="M100 410 H40 V540"/>
+    <path d="M206 440 H180"/>
+    <path d="M374 455 H390 V540"/>
+    <path d="M480 510 V540"/>
+    <path d="M614 470 V540"/>
+    <path d="M702 502 H760 V540"/>
+  </g>
+  <g font-size="14" font-weight="600" fill="#111">
+    <text x="110" y="330" font-size="13">жалюзі</text>
+    <text x="110" y="345" font-size="13">з приводом</text>
+    <text x="320" y="250" font-size="13">розумна лампа</text>
+    <text x="464" y="273" font-size="13">термостат</text>
+    <text x="494" y="342" font-size="13" text-anchor="end">асистент</text>
+    <text x="30" y="560">холодильник</text>
+    <text x="300" y="560">замок і відеодзвінок</text>
+    <text x="440" y="560">робот-пилосос</text>
+    <text x="580" y="560">роутер</text>
+    <text x="660" y="560">датчик протікання</text>
+  </g>
+  <text x="214" y="420" font-size="13" font-weight="600" fill="#111" text-anchor="end">чайник</text>
+  <text x="540" y="418" font-size="12" fill="#333" text-anchor="middle">датчик руху</text>
+</svg>

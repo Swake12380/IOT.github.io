@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Розумний дім — Інтернет речей</title>
+  <meta name="claude:search" content="Сторінка про розумний дім: які пристрої бувають і які дані збирають, симулятор правил автоматизації, аудіо «Ранок у розумному домі», протоколи зв'язку Wi-Fi, Zigbee, Thread, Matter і носимі пристрої.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M6 7l5 5M24 8l-5 4M7 24l4-5M24 23l-5-4" stroke="currentColor" stroke-width="2"/><circle cx="4" cy="5" r="3" fill="currentColor"/><circle cx="26" cy="6" r="3" fill="currentColor"/><circle cx="5" cy="26" r="3" fill="currentColor"/><circle cx="26" cy="25" r="3" fill="currentColor"/><circle cx="15" cy="15" r="6" fill="#ffe600" stroke="currentColor" stroke-width="2.5"/></svg>
+      Інтернет речей
+    </a>
+    <nav class="menu" aria-label="Головне меню">
+      <a href="index.html">Головна</a>
+      <a href="smart-home.html" aria-current="page">Розумний дім</a>
+      <a href="smart-city.html">Розумне місто</a>
+      <a href="security.html">Безпека даних</a>
+      <a href="about.html">Про проєкт</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker"><a href="index.html">Головна</a> / Розумний дім</p>
+        <h1>Розумний дім</h1>
+        <p class="lead">Будинок, який сам вимикає світло, тримає комфортну температуру і попереджає про протікання. Пристрої в ньому обмінюються даними між собою і з вашим телефоном.</p>
+        <div class="btns">
+          <a class="btn main" href="#sim">Спробувати симулятор</a>
+          <a class="btn" href="#audio">Послухати аудіо</a>
+        </div>
+      </div>
+      <figure>
+        <img src="media/smart-home.svg" width="800" height="580" alt="Розріз будинку: у спальні лампа й жалюзі з приводом, у вітальні термостат, колонка й телевізор, на кухні холодильник і чайник, у передпокої замок, відеодзвінок і робот-пилосос, у коморі роутер і датчик протікання">
+      </figure>
+    </div>
+  </div>
+
+  <section id="devices">
+    <div class="wrap">
+      <h2>Пристрої розумного дому</h2>
+      <p>Кожен пристрій робить щось корисне — і водночас збирає дані. Під кожною карткою вказано, що саме він знає про вас.</p>
+      <div class="grid">
+        <div><h3>Розумне освітлення</h3><p>Лампи змінюють яскравість і колір, вмикаються за розкладом або коли хтось заходить у кімнату.</p><p class="data">Збирає: коли ви вдома, коли лягаєте спати.</p></div>
+        <div><h3>Термостат</h3><p>Вчиться вашому розкладу, знижує температуру, коли нікого немає, і прогріває дім до повернення.</p><p class="data">Збирає: температуру, присутність, звички.</p></div>
+        <div><h3>Розумні розетки</h3><p>Вимикають прилади за розкладом і показують, скільки електрики споживає кожен з них.</p><p class="data">Збирає: споживання енергії по годинах.</p></div>
+        <div><h3>Замок і відеодзвінок</h3><p>Двері відчиняються з телефона, гість отримує тимчасовий код, а дзвінок показує, хто стоїть під дверима.</p><p class="data">Збирає: відео, хто й коли приходить.</p></div>
+        <div><h3>Датчики безпеки</h3><p>Датчики диму, газу, протікання, відчинення вікон і руху миттєво надсилають тривогу на телефон.</p><p class="data">Збирає: події в домі.</p></div>
+        <div><h3>Голосовий асистент</h3><p>Розумна колонка виконує голосові команди й керує іншими пристроями: «Увімкни світло в кухні».</p><p class="data">Збирає: голосові запити, іноді — випадкові розмови.</p></div>
+        <div><h3>Робот-пилосос</h3><p>Прибирає за розкладом, поки нікого немає, і сам повертається на зарядку.</p><p class="data">Збирає: детальну карту вашого житла.</p></div>
+        <div><h3>Побутова техніка</h3><p>Пральна машина повідомляє про кінець прання, холодильник — про відчинені дверцята.</p><p class="data">Збирає: режими використання.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sim" class="alt">
+    <div class="wrap">
+      <h2>Симулятор: як дім реагує на події</h2>
+      <p>Змінюйте умови ліворуч — і дивіться, які правила автоматизації спрацюють. Саме так працюють сценарії в застосунках для розумного дому.</p>
+      <div class="sim">
+        <div>
+          <div class="field">
+            <label for="s-time">Час доби</label>
+            <select id="s-time">
+              <option value="morning">Ранок, 07:00</option>
+              <option value="day">День, 13:00</option>
+              <option value="evening" selected>Вечір, 19:00</option>
+              <option value="night">Ніч, 23:30</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="s-temp">Температура в кімнаті: <output id="s-temp-out">22 °C</output></label>
+            <input type="range" id="s-temp" min="15" max="32" value="22" step="1">
+          </div>
+          <label class="check"><input type="checkbox" id="s-home" checked>Хтось є вдома</label>
+          <label class="check"><input type="checkbox" id="s-leak">Датчик протікання спрацював</label>
+          <label class="check"><input type="checkbox" id="s-smoke">Датчик диму спрацював</label>
+        </div>
+        <div>
+          <h3>Стан пристроїв</h3>
+          <ul class="devs" id="s-devs" aria-live="polite"></ul>
+          <div class="log" id="s-log"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="audio">
+    <div class="wrap">
+      <h2>Аудіо: ранок у розумному домі</h2>
+      <p>Півтори хвилини звичайного ранку, коли все відбувається автоматично: від світанкового будильника до постановки квартири на охорону. Звукова сцена створена для цього сайту. Натисніть на час, щоб перейти до потрібного моменту.</p>
+      <div class="media">
+        <div class="player">
+          <h3>Ранок у розумному домі · 1:30</h3>
+          <audio id="morning" controls preload="metadata">
+            <source src="media/smart-morning.mp3" type="audio/mpeg">
+            Ваш браузер не підтримує аудіо.
+          </audio>
+          <ol class="tracklist">
+            <li><button type="button" data-for="morning" data-seek="0">0:00</button>Ніч. Тихо гуде холодильник</li>
+            <li><button type="button" data-for="morning" data-seek="5">0:05</button>Світанковий будильник поступово стає гучнішим</li>
+            <li><button type="button" data-for="morning" data-seek="16">0:16</button>Жалюзі піднімаються за розкладом</li>
+            <li><button type="button" data-for="morning" data-seek="25">0:25</button>Голосовий асистент підтверджує команду</li>
+            <li><button type="button" data-for="morning" data-seek="28">0:28</button>Чайник закипає і вимикається сам</li>
+            <li><button type="button" data-for="morning" data-seek="50">0:50</button>Робот-пилосос починає прибирання</li>
+            <li><button type="button" data-for="morning" data-seek="67">1:07</button>Розумний замок зачиняє двері</li>
+            <li><button type="button" data-for="morning" data-seek="72">1:12</button>Сповіщення і відлік постановки на охорону</li>
+            <li><button type="button" data-for="morning" data-seek="84">1:24</button>Дім переходить у режим економії</li>
+          </ol>
+        </div>
+        <div>
+          <h3>Що відбувається за лаштунками</h3>
+          <p>Жодну з цих дій людина не запускала вручну. Будильник, жалюзі й чайник спрацювали за <b>розкладом</b>. Замок і сигналізація — за <b>геолокацією</b>: телефони всіх мешканців покинули зону навколо дому.</p>
+          <p>Робот-пилосос дочекався, коли квартира спорожніє, — про це йому «сказав» датчик руху.</p>
+          <p class="soft">Такі ланцюжки називають <b>сценаріями</b>: «ЯКЩО подія — ТО дія».</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="protocols" class="alt">
+    <div class="wrap">
+      <h2>Якою мовою говорять пристрої</h2>
+      <p>Розумні речі використовують різні бездротові технології. Одні передають багато даних, інші — працюють роками від однієї батарейки.</p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Технологія</th><th>Дальність у квартирі</th><th>Енергія</th><th>Де використовують</th></tr></thead>
+          <tbody>
+            <tr><td>Wi-Fi</td><td>десятки метрів</td><td>багато</td><td>камери, телевізори, колонки</td></tr>
+            <tr><td>Bluetooth LE</td><td>до 10–30 м</td><td>мало</td><td>годинники, браслети, замки</td></tr>
+            <tr><td>Zigbee</td><td>10–20 м, сітка</td><td>дуже мало</td><td>датчики, лампи, розетки</td></tr>
+            <tr><td>Z-Wave</td><td>до 30 м, сітка</td><td>дуже мало</td><td>замки, датчики безпеки</td></tr>
+            <tr><td>Thread</td><td>10–30 м, сітка</td><td>дуже мало</td><td>нові пристрої з Matter</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:20px"><b>Сітка</b> (mesh) означає, що кожен пристрій передає сигнал сусідньому — і мережа покриває весь будинок. А <b>Matter</b> — це не радіо, а спільний «словник», який з 2022 року підтримують Apple, Google, Amazon, Samsung та інші. Завдяки йому лампа одного бренду слухається застосунку іншого.</p>
+    </div>
+  </section>
+
+  <section id="wearables">
+    <div class="wrap">
+      <div class="intro">
+        <figure>
+          <img src="media/wearables.svg" width="800" height="460" alt="Розумний годинник показує пульс 72 удари на хвилину і через Bluetooth передає дані на телефон, де видно 8412 кроків і 7 годин 20 хвилин сну" loading="lazy">
+          <figcaption>Годинник вимірює, телефон зберігає і відправляє у хмару.</figcaption>
+        </figure>
+        <div>
+          <h2>Носимі пристрої</h2>
+          <p>Розумні годинники, фітнес-браслети, кільця й датчики глюкози — це IoT, який ми носимо на собі. Вони рахують кроки, пульс, сон, рівень кисню в крові, а деякі вміють знімати кардіограму.</p>
+          <p>Ці дані допомагають помітити проблеми зі здоров'ям, але водночас вони — найчутливіші. Європейський регламент GDPR відносить дані про здоров'я до <b>особливої категорії</b>, яку можна обробляти лише за суворих умов.</p>
+          <p><a href="security.html">Як захистити свої дані</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="about">
+      <h4>Інтернет речей: як мережі змінюють побут</h4>
+      <p>Навчальний сайт про концепцію IoT, розумний дім, розумне місто і безпеку даних.</p>
+    </div>
+    <nav aria-label="Карта сайту">
+      <h4>Сторінки</h4>
+      <a href="index.html">Головна</a>
+      <a href="smart-home.html">Розумний дім</a>
+      <a href="smart-city.html">Розумне місто</a>
+      <a href="security.html">Безпека даних</a>
+      <a href="about.html">Про проєкт</a>
+    </nav>
+    <div>
+      <h4>Медіа</h4>
+      <p>Відео — на головній<br>Аудіо — у розділі «Розумний дім»<br>7 ілюстрацій на всіх сторінках</p>
+    </div>
+    <p class="copy">Шкільний проєкт, 2026. Зроблено на HTML і CSS.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

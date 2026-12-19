@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Golos Text, Segoe UI, Arial, sans-serif">
+  <title>Розумний годинник показує пульс і передає дані на телефон через Bluetooth</title>
+  <rect width="800" height="460" fill="#d8d8d4"/>
+  <!-- годинник -->
+  <rect x="205" y="10" width="90" height="440" rx="22" fill="#6b6b67" stroke="#111" stroke-width="3"/>
+  <path d="M205 60 H295 M205 400 H295" stroke="#111" stroke-width="2"/>
+  <rect x="176" y="120" width="148" height="210" rx="36" fill="#111" stroke="#111" stroke-width="3"/>
+  <rect x="322" y="180" width="10" height="34" rx="4" fill="#111"/>
+  <rect x="192" y="136" width="116" height="178" rx="26" fill="#1f1f1e"/>
+  <path d="M250 212 C236 200 220 190 220 176 C220 166 228 160 236 160 C243 160 248 165 250 169 C252 165 257 160 264 160 C272 160 280 166 280 176 C280 190 264 200 250 212 Z" fill="#ffe600"/>
+  <text x="250" y="260" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">72</text>
+  <text x="250" y="282" text-anchor="middle" font-size="14" fill="#cfcfca">уд/хв</text>
+  <polyline points="206,300 226,300 232,290 238,306 244,296 294,296" fill="none" stroke="#ffe600" stroke-width="2"/>
+  <!-- зв'язок -->
+  <path d="M336 230 H476" stroke="#111" stroke-width="3" stroke-dasharray="8 8"/>
+  <circle cx="406" cy="230" r="9" fill="#ffe600" stroke="#111" stroke-width="2.5"/>
+  <rect x="344" y="184" width="124" height="28" fill="#fff"/>
+  <text x="406" y="204" text-anchor="middle" font-size="15" font-weight="700" fill="#111">Bluetooth LE</text>
+  <!-- телефон -->
+  <rect x="480" y="40" width="170" height="370" rx="26" fill="#111"/>
+  <rect x="494" y="70" width="142" height="310" rx="8" fill="#fff"/>
+  <rect x="545" y="52" width="40" height="8" rx="4" fill="#333"/>
+  <text x="506" y="100" font-size="14" fill="#555">Сьогодні</text>
+  <text x="506" y="134" font-size="30" font-weight="700" fill="#111">8 412</text>
+  <text x="506" y="154" font-size="13" fill="#555">кроків</text>
+  <g fill="#111">
+    <rect x="508" y="230" width="12" height="40"/><rect x="526" y="214" width="12" height="56"/><rect x="544" y="240" width="12" height="30"/>
+    <rect x="562" y="204" width="12" height="66"/><rect x="580" y="222" width="12" height="48"/><rect x="598" y="236" width="12" height="34"/>
+  </g>
+  <rect x="616" y="196" width="12" height="74" fill="#ffe600" stroke="#111" stroke-width="1.5"/>
+  <path d="M504 271 H628" stroke="#111" stroke-width="1.5"/>
+  <text x="506" y="292" font-size="11" fill="#555">пн вт ср чт пт сб нд</text>
+  <path d="M504 308 H628" stroke="#e0e0dc" stroke-width="1.5"/>
+  <text x="506" y="332" font-size="13" fill="#555">Сон</text>
+  <text x="506" y="354" font-size="17" font-weight="700" fill="#111">7 год 20 хв</text>
+  <!-- підписи -->
+  <g font-size="16" font-weight="600" fill="#111">
+    <text x="20" y="140">Датчик пульсу</text><text x="20" y="160" font-size="13" font-weight="400">світиться і рахує</text><text x="20" y="176" font-size="13" font-weight="400">удари серця</text>
+    <text x="20" y="380">Акселерометр</text><text x="20" y="400" font-size="13" font-weight="400">рахує кроки й сон</text>
+    <text x="672" y="140">Застосунок</text><text x="672" y="160" font-size="13" font-weight="400">зберігає історію</text><text x="672" y="176" font-size="13" font-weight="400">і шле у хмару</text>
+  </g>
+  <path d="M140 150 H176 M130 372 H205 M660 136 H650" stroke="#111" stroke-width="1.5"/>
+</svg>
